@@ -15,7 +15,7 @@
           alt="Logótipo da Netflix" width="60px"/>
           <span class="cabecalho__texto">Início</span>
       </div>
-      <div class="cabecalho__botões">
+      <div class="cabecalho__botoes">
         <button  type="button" class="botao-icone" data-popover-target="modal-transferencias" aria-label="Ver todas as transferências">
           <i class="fas fa-download icon-white" aria-hidden="true"></i>
         </button>
@@ -24,22 +24,35 @@
           <span class="notificacao-sinal" aria-hidden="true"></span>
         </button>
       </div>
-      
+      <nav class="menu-categorias" aria-label="Categorias de conteúdos">
+        <details class="barra-categorias" open>
+          <summary class="barra-categorias__topo">
+            <i class="fas fa-chevron-down seta" aria-hidden="true"></i>
+          </summary>
+
+          <fieldset class="filtro-categorias">
+            <button class="chip"><a href="#series">Séries</a></button>
+            <button class="chip"><a href="#filmes">Filmes</a></button>
+            <button class="chip"><a href="#curtas">Curtas</a></button>
+            <button class="chip"><a href="#originais">Originais</a></button>
+            <button class="chip"><a href="#documentarios">Documentários</a></button>
+          </fieldset>
+        </details>
+      </nav>
     </header>
     <main id="conteudo-principal" class="principal">
-      <nav class="carousel-viewport" id="viewport">
-        <div class="carousel-track" id="track">
-          <button class="chip">Séries</button>
-          <button class="chip">Filmes</button>
-          <button class="chip">Curtas</button>
-          <button class="chip">Originais festiva</button>
-          <button class="chip">Documentários</button>
-        </div>
-      </nav>
+      
+      
       <section class="hero">
-        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
-          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
-          class="hero__imagem"        >
+        <!-- Use <iframe> for YouTube embeds, or <video> for local files -->
+        <iframe
+          src="https://youtu.be/rXTVuCwk080?t=9"
+          title="Trailer do filme"
+          class="hero__imagem"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+          allowfullscreen>
+        </iframe>
         <div class="hero__overlay">
           <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1><label for="hero__titulo">2013</label>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
@@ -56,7 +69,7 @@
         <ul>
 
           <h2>Filmes para maratonar este Natal</h2>
-          <li><section class="natal">
+          <li><section class="filmes">
             <article class="seccao">
               <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
               <div class="hero__overlay">
@@ -130,7 +143,7 @@
            </section></li>
 
           <h2>Séries de Natal</h2>
-          <li><section class="serie">
+          <li><section class="series">
             <article class="seccao">
               <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
               <div class="hero__overlay">
@@ -202,8 +215,8 @@
             </article>
 
            </section></li>
-          <h2>Natal em Familia</h2>
-          <li><section class="familia">
+          <h2>Curtas de Natal</h2>
+          <li><section class="curtas">
             <article class="seccao">
               <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
               <div class="hero__overlay">
@@ -275,8 +288,8 @@
             </article>
 
            </section></li>
-          <h2>Comédia para este Natal</h2>
-          <li><section class="comedia">
+          <h2>Originais para este Natal</h2>
+          <li><section class="originais">
             <article class="seccao">
               <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
               <div class="hero__overlay">
@@ -348,8 +361,8 @@
             </article>
 
            </section></li>
-          <h2>Romance em Natal</h2>
-          <li><section class="romance">
+          <h2>Documentários sobre Natal</h2>
+          <li><section class="documentarios">
         <article class="seccao">
               <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
               <div class="hero__overlay">
@@ -429,7 +442,10 @@
     <div class="bottom-menu">
       <a href="#conteudo-principal"><div class="bottom-button"><i class="fa fa-home"></i></div></a>
       <div class="bottom-button"><i class="fa fa-search"></i></div>
-      <div class="bottom-button"><i class="fa fa-user"></i></div>
+      <div class="bottom-button">
+        <a href="#configuracoes" class="botao-acao" aria-label="Abrir configurações">
+            <i class="fas fa-cog" aria-hidden="true"></i>
+      </div>
     </div>
   </footer>
 </html>
