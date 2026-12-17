@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Netflix — Projeto I de Design Hipermédia</title>
+    <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" />   
+    <link rel="stylesheet" href="ProjetoDH-Parte1.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+  </head>
+  <body>
+    <header class="cabecalho">
+      <div class="cabecalho__logo">
+        <img src="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg"
+          alt="Logótipo da Netflix" width="60px"/>
+          <span class="cabecalho__texto">Início</span>
+      </div>
+      <div class="cabecalho__botões">
+        <button  type="button" class="botao-icone" data-popover-target="modal-transferencias" aria-label="Ver todas as transferências">
+          <i class="fas fa-download icon-white" aria-hidden="true"></i>
+        </button>
+        <button type="button" class="botao-icone" data-popover-target="modal-notificacoes" aria-label="Abrir notificações">
+          <i class="fas fa-bell icon-white" aria-hidden="true"></i>
+          <span class="notificacao-sinal" aria-hidden="true"></span>
+        </button>
+      </div>
+      
+    </header>
+    <main id="conteudo-principal" class="principal">
+      <nav class="carousel-viewport" id="viewport">
+        <div class="carousel-track" id="track">
+          <button class="chip">Séries</button>
+          <button class="chip">Filmes</button>
+          <button class="chip">Curtas</button>
+          <button class="chip">Originais festiva</button>
+          <button class="chip">Documentários</button>
+        </div>
+      </nav>
+      <section class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1><label for="hero__titulo">2013</label>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+          <div class="hero__botoes">
+            <a href="#detalhes" class="cta-primario">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="nav-list">
+        <ul>
+
+          <h2>Filmes para maratonar este Natal</h2>
+          <li><section class="natal">
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+           </section></li>
+
+          <h2>Séries de Natal</h2>
+          <li><section class="serie">
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+           </section></li>
+          <h2>Natal em Familia</h2>
+          <li><section class="familia">
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+           </section></li>
+          <h2>Comédia para este Natal</h2>
+          <li><section class="comedia">
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+           </section></li>
+          <h2>Romance em Natal</h2>
+          <li><section class="romance">
+        <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article class="seccao">
+              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
+              <div class="hero__overlay">
+                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+                <div class="hero__botoes">
+                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
+                    <i class="fas fa-play" aria-hidden="true"></i>
+                    <span>Ver detalhes</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+           </section></li>
+        </ul>
+      </section>
+    </main>
+  </body>
+  <footer>
+    <div class="bottom-menu">
+      <a href="#conteudo-principal"><div class="bottom-button"><i class="fa fa-home"></i></div></a>
+      <div class="bottom-button"><i class="fa fa-search"></i></div>
+      <div class="bottom-button"><i class="fa fa-user"></i></div>
+    </div>
+  </footer>
+</html>
+
+
+<!--
+#Adicionar popover e ajustar a dimensão do modal
+#Alterar o section dentro do section e substituir por article
+#Adicionar o video e sua descrição, ano e categorias
+#adicionar destino a todas as ligações
+#Cinco toggles com estado on/off visível, cada um
+com <label> associado e grupo com <fieldset>/<legend>.
+#Utilização estruturada de media e container queries, e conceitos de CSS
+avançados de acordo com os lecionados nas aulas (is, has, nesting, etc.)
+#
+
+
+#testa assim em casa para acumula testes-->
