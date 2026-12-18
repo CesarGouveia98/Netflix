@@ -19,6 +19,7 @@ A estrutura do documento segue uma abordagem semântica com `lang="pt-PT"` e div
 
 - **Abordagem *mobile-first*:** base definida a partir de `320px` com progressão através de *media queries* (`min-width`) e *container queries* (`@container`).
 - **CSS moderno sem JS:** variáveis CSS (`--cor-*`, `--espaco-*`), seletores avançados (`:has()`, `:is()`, *nesting*), animações com `@keyframes` para o movimento horizontal das categorias e respeito por `prefers-reduced-motion`.
+- **Commits,Push & Deployment:** Exportação de código ao Github, para criação de página com intuito de realizar a validação da página. 
 - **Validação e testes:** verificação de contraste e acessibilidade no Monitor de Acessibilidade (evolução registada até à pontuação **10/10**), validação estrutural e testes manuais de navegação por teclado (`Tab`, `Enter`, `Espaço`), *reflow* a `320px` e zoom.
 - ### Evidências da avaliação
 
@@ -28,6 +29,7 @@ A estrutura do documento segue uma abordagem semântica com `lang="pt-PT"` e div
 #### obs: As imagens/print do progresso foram perdidas ao guardar junto com o relatório do acessmonitor
 
 ## 4. Desafios e Soluções
+- **Proteção de Phishing:** Muitos navegadores, estão atribuindo proteção de páginas estranhas e os que resultavam eventualmente deixaram poder exibir a página ou poder usar a ferramenta para validar para esse mesmo navegador.
 - **Extensão longa de código:** Com dificuldade de leitura extensa, recomendação de IA, converteu 1230 linhas em 300 linhas.
 - **Semântica do código:** Dificuldades na estruturação da página, por falha de fechos, nome de variáveis errados, repetição de chamada de códigos em css e demais conflitos.
 - **Contraste WCAG AA no Monitor de Acessibilidade:** identificação inicial de falhas de contraste (incluindo elementos internos de botões e estados secundários), resolvidas com ajustes de superfícies, gradientes e cores de texto até atingir 10/10.
