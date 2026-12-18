@@ -40,7 +40,8 @@ A estrutura do documento segue uma abordagem semântica com `lang="pt-PT"` e div
 O projeto demonstra que é possível construir uma interface de streaming responsiva, acessível e interativa recorrendo apenas a HTML5 e CSS3 nativos, conciliando estética, navegação por teclado e conformidade com o Monitor de Acessibilidade. A iteração contínua sobre o DOM e o CSS foi decisiva para estabilizar o *layout* *mobile-first* e deixar a solução pronta para a defesa oral.
 ### Evidências da avaliação
 
-![Resultado da análise de acessibilidade]
-(<img width="425" height="797" alt="image" src="https://github.com/user-attachments/assets/0326510c-a1f3-4980-99d7-574c5274b510" />)
-###obs: As imagens/print do progresso foram perdidas ao guardar junto com o relatório do acessmonitor
+
+<img width="425" height="797" alt="image" src="https://github.com/user-attachments/assets/0326510c-a1f3-4980-99d7-574c5274b510" />
+
+### obs: As imagens/print do progresso foram perdidas ao guardar junto com o relatório do acessmonitor
 ```[cite: 17, 18, 19]
