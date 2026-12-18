@@ -26,16 +26,16 @@
       </div>
       <nav class="menu-categorias" aria-label="Categorias de conteúdos">
         <details class="barra-categorias" open>
-          <summary class="barra-categorias__topo">
+          <summary class="barra-categorias__topo" aria-label="Alternar menu de categorias">
             <i class="fas fa-chevron-down seta" aria-hidden="true"></i>
           </summary>
 
           <fieldset class="filtro-categorias">
-            <button class="chip"><a href="#series">Séries</a></button>
-            <button class="chip"><a href="#filmes">Filmes</a></button>
-            <button class="chip"><a href="#curtas">Curtas</a></button>
-            <button class="chip"><a href="#originais">Originais</a></button>
-            <button class="chip"><a href="#documentarios">Documentários</a></button>
+            <button class="chip" href="#series">Séries</button>
+            <button class="chip" href="#filmes">Filmes</button>
+            <button class="chip" href="#curtas">Curtas</button>
+            <button class="chip" href="#originais">Originais</button>
+            <button class="chip" href="#documentarios">Documentários</button>
           </fieldset>
         </details>
       </nav>
@@ -43,411 +43,1175 @@
     <main id="conteudo-principal" class="principal">
       
       
-      <section class="hero">
-        <!-- Use <iframe> for YouTube embeds, or <video> for local files -->
-        <iframe
-          src="https://youtu.be/rXTVuCwk080?t=9"
-          title="Trailer do filme"
-          class="hero__imagem"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
-          allowfullscreen>
-        </iframe>
+      <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
         <div class="hero__overlay">
-          <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1><label for="hero__titulo">2013</label>
+          <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-          <div class="hero__botoes">
-            <a href="#detalhes" class="cta-primario">
+            <button type="button" class="cta-primario" popovertarget="modal-horizonte" data-popover-target="modal-horizonte" aria-label="Ver detalhes">
               <i class="fas fa-play" aria-hidden="true"></i>
               <span>Ver detalhes</span>
-            </a>
-          </div>
+            </button>
         </div>
-      </section>
+      </article>
+      <dialog id="modal-horizonte" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-horizonte" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
       <section class="nav-list">
         <ul>
 
           <h2>Filmes para maratonar este Natal</h2>
           <li><section class="filmes">
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-f1" data-popover-target="modal-f1" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+      <dialog id="modal-f1" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-f1" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3  class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-f2" data-popover-target="modal-f2" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+      <dialog id="modal-f2" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-f2" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-f3" data-popover-target="modal-f3" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+      <dialog id="modal-f3" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-f3" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-f4" data-popover-target="modal-f4" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+      <dialog id="modal-f4" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-f4" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
+
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-f5" data-popover-target="modal-f5" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+
+      <dialog id="modal-f5" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-f5" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
            </section></li>
 
           <h2>Séries de Natal</h2>
           <li><section class="series">
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-s1" data-popover-target="modal-s1" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+      <dialog id="modal-s1" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-s1" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-s2" data-popover-target="modal-s2" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+      <dialog id="modal-s2" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-s2" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-s3" data-popover-target="modal-s3" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+
+      <dialog id="modal-s3" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-s3" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
+
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-s4" data-popover-target="modal-s4" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+
+      <dialog id="modal-s4" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-s4" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
+
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-s5" data-popover-target="modal-s5" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+
+      <dialog id="modal-s5" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-s5" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
            </section></li>
           <h2>Curtas de Natal</h2>
           <li><section class="curtas">
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-c1" data-popover-target="modal-c1" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+      <dialog id="modal-c1" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-c1" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-c2" data-popover-target="modal-c2" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+      <dialog id="modal-c2" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-c2" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-c3" data-popover-target="modal-c3" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+
+      <dialog id="modal-c3" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-c3" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
+
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-c4" data-popover-target="modal-c4" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+
+      <dialog id="modal-c4" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-c4" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
+
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-c5" data-popover-target="modal-c5" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+
+      <dialog id="modal-c5" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-c5" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
            </section></li>
           <h2>Originais para este Natal</h2>
           <li><section class="originais">
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-o1" data-popover-target="modal-o1" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+      <dialog id="modal-o1" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-o1" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-o2" data-popover-target="modal-o2" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+      <dialog id="modal-o2" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-o2" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-o3" data-popover-target="modal-o3" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+
+      <dialog id="modal-o3" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-o3" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
+
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-o4" data-popover-target="modal-o4" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+
+      <dialog id="modal-o4" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-o4" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
+
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-o5" data-popover-target="modal-o5" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+
+      <dialog id="modal-o5" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-o5" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
            </section></li>
           <h2>Documentários sobre Natal</h2>
           <li><section class="documentarios">
-        <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+        <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-d1" data-popover-target="modal-d1" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+      <dialog id="modal-d1" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-d1" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-d2" data-popover-target="modal-d2" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+      <dialog id="modal-d2" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-d2" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
-            <article class="seccao">
-              <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80" alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"class="hero__imagem">
-              <div class="hero__overlay">
-                <h1 id="titulo-hero" class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
-                <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
-                <div class="hero__botoes">
-                  <button type="button" class="botao-play" popovertarget="modal-play" aria-label="Ver os detalhes">
-                    <i class="fas fa-play" aria-hidden="true"></i>
-                    <span>Ver detalhes</span>
-                  </button>
-                </div>
-              </div>
-            </article>
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-d3" data-popover-target="modal-d3" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+
+      <dialog id="modal-d3" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-d3" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
+
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-d4" data-popover-target="modal-d4" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+
+      <dialog id="modal-d4" popover class="modal-detalhes">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-d4" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
+
+            <article class="hero">
+        <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
+          alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
+          class="hero__imagem"        >
+        <div class="hero__overlay">
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <span class="hero__ano">2013</span>
+          <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
+            <button type="button" class="cta-primario" popovertarget="modal-d5" data-popover-target="modal-d5" aria-label="Ver detalhes">
+              <i class="fas fa-play" aria-hidden="true"></i>
+              <span>Ver detalhes</span>
+            </button>
+        </div>
+      </article>
+
+      <dialog id="modal-d5" popover class="modal-detalhes">
+      <div class="modal-detalhes__conteudo">
+        <button type="button" class="modal-detalhes__fechar" popovertarget="modal-d5" popovertargetaction="hide" aria-label="Fechar janela">
+          <i class="fas fa-times" aria-hidden="true"></i>
+        </button>
+        <div class="modal-detalhes__video-wrap">
+          <iframe
+            src="https://www.youtube-nocookie.com/embed/HmseKQpmthA"
+            title="Trailer: Horizonte Atlântico"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="modal-detalhes__info">
+          <h2>Horizonte Atlântico</h2>
+          <p class="modal-detalhes__meta">
+            <span><strong>Ano:</strong> 2013</span>
+            <span><strong>Avaliação:</strong> 4.6 / 5</span>
+          </p>
+          <p><strong>Resumo:</strong> Uma viagem de inverno pelo Atlântico com ambiente festivo e mistério.</p>
+          <p><strong>Sinopse:</strong> Durante a quadra natalícia, uma equipa segue sinais antigos no oceano e descobre um farol esquecido onde o tempo parece abrandar.</p>
+        </div>
+      </div>
+    </dialog>
 
            </section></li>
         </ul>
       </section>
     </main>
-  </body>
-  <footer>
+    <footer>
     <div class="bottom-menu">
-      <a href="#conteudo-principal"><div class="bottom-button"><i class="fa fa-home"></i></div></a>
-      <div class="bottom-button"><i class="fa fa-search"></i></div>
+      <a href="#conteudo-principal" aria-label="Retornar à página inicial"><div class="bottom-button"><i class="fa fa-home"></i></div></a>
+      <div class="bottom-button" aria-label="Realizar Pesquisa"><i class="fa fa-search"></i></div>
       <div class="bottom-button">
-        <a href="#configuracoes" class="botao-acao" aria-label="Abrir configurações">
-            <i class="fas fa-cog" aria-hidden="true"></i>
+        <button type="button"  class="botao-acao"  popovertarget="modal-configuracoes" aria-label="Abrir configurações">
+          <i class="fas fa-cog" aria-hidden="true"></i>
+        </button>
+        <dialog id="modal-configuracoes" popover class="modal-detalhes modal-configuracoes">
+          <div class="modal-detalhes__conteudo">
+            <button
+              type="button"
+              class="modal-detalhes__fechar"
+              popovertarget="modal-configuracoes"
+              popovertargetaction="hide"
+              aria-label="Fechar configurações"
+            >
+              <i class="fas fa-times" aria-hidden="true"></i>
+            </button>
+
+            <form class="config-form">
+              <fieldset class="config-grupo">
+                <legend class="config-grupo__titulo">Configurações de reprodução</legend>
+
+                <div class="config-item">
+                  <label for="toggle-legendas" class="config-item__rotulo">Legendas</label>
+                  <div class="config-item__controlo">
+                    <input type="checkbox" id="toggle-legendas" class="toggle__input" />
+                    <label for="toggle-legendas" class="toggle__switch">
+                      <span class="toggle__pista" aria-hidden="true"></span>
+                      <span class="toggle__estado" aria-hidden="true"></span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="config-item">
+                  <label for="toggle-velocidade" class="config-item__rotulo">Controlo de velocidade</label>
+                  <div class="config-item__controlo">
+                    <input type="checkbox" id="toggle-velocidade" class="toggle__input" />
+                    <label for="toggle-velocidade" class="toggle__switch">
+                      <span class="toggle__pista" aria-hidden="true"></span>
+                      <span class="toggle__estado" aria-hidden="true"></span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="config-item">
+                  <label for="toggle-voz" class="config-item__rotulo">Atalhos comandos de voz</label>
+                  <div class="config-item__controlo">
+                    <input type="checkbox" id="toggle-voz" class="toggle__input" />
+                    <label for="toggle-voz" class="toggle__switch">
+                      <span class="toggle__pista" aria-hidden="true"></span>
+                      <span class="toggle__estado" aria-hidden="true"></span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="config-item">
+                  <label for="toggle-resolucao" class="config-item__rotulo">2K / 4K</label>
+                  <div class="config-item__controlo">
+                    <input type="checkbox" id="toggle-resolucao" class="toggle__input" />
+                    <label for="toggle-resolucao" class="toggle__switch">
+                      <span class="toggle__pista" aria-hidden="true"></span>
+                      <span class="toggle__estado" aria-hidden="true"></span>
+                    </label>
+                  </div>
+                </div>
+
+                <div class="config-item">
+                  <label for="toggle-autoplay" class="config-item__rotulo">Reprodução automática</label>
+                  <div class="config-item__controlo">
+                    <input type="checkbox" id="toggle-autoplay" class="toggle__input" />
+                    <label for="toggle-autoplay" class="toggle__switch">
+                      <span class="toggle__pista" aria-hidden="true"></span>
+                      <span class="toggle__estado" aria-hidden="true"></span>
+                    </label>
+                  </div>
+                </div>
+              </fieldset>
+            </form>
+          </div>
+        </dialog>
       </div>
     </div>
   </footer>
+ </body>
 </html>
 
 

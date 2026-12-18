@@ -76,7 +76,6 @@ header{
   padding: 20px 16px 10px;
   background: radial-gradient(circle at top right, var(--cor-gradiente-topo) 0%, var(--cor-fundo) 100%);
   overflow: visible;
-  min-height: fit-content;    
 }
 
 fieldset{
@@ -178,7 +177,7 @@ footer{
     font-size: x-large;
     gap: 0;
     padding: 1rem 1.5rem;
-    border: 2px solid #f5f7fa;
+    border: 2px solid var(--cor-texto);
     border-radius: 40px;
     scroll-snap-align: end ;
     bottom: 0;
@@ -192,7 +191,7 @@ details{
   display: flex;
   align-items: end;
   justify-content: center;
-  background-color: var(--cor-superficie) 0.2;
+  background-color: color-mix(in srgb, var(--cor-superficie) 20%, transparent); /* var(--cor-superficie) with 0.2 opacity */
   width: 100%;
 }
 /* Esconde o triângulo padrão do browser no <summary> */
@@ -221,6 +220,7 @@ details{
 }
 
 /* Quando está aberto, roda a seta para cima */
+/* Certifique-se de que .barra-categorias é usado em um <details> para que [open] funcione */
 .barra-categorias[open] .barra-categorias__topo .seta {
 
   transform: rotate(180deg);
@@ -235,4 +235,330 @@ details{
   justify-content: center;
   gap: 8px;
   padding: 0;
+}
+
+/* ==========================================================================
+   MODAIS DE DETALHES (<dialog popover>)
+   ========================================================================== */
+
+.modal-detalhes {
+  box-sizing: border-box;
+  width: min(92vw, 720px);
+  max-height: 90vh;
+  overflow-y: auto;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-borda);
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  padding: 0;
+}
+
+.modal-detalhes[open] {
+  display: block;
+  margin: auto;
+}
+
+
+.modal-detalhes::backdrop {
+  background: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(3px);
+}
+
+.modal-detalhes__conteudo {
+  position: relative;
+  padding: var(--espaco-lg) var(--espaco-md);
+}
+
+.modal-detalhes__fechar {
+  position: sticky;
+  top: 0;
+  float: right;
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--cor-superficie-elevada);
+  color: var(--cor-texto);
+  border: 1px solid var(--cor-borda);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background var(--transicao), color var(--transicao);
+}
+
+.modal-detalhes__fechar:hover {
+  background: var(--cor-destaque);
+  color: var(--cor-texto);
+}
+
+.modal-detalhes__video-wrap {
+  clear: both;
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin-top: var(--espaco-sm);
+}
+
+.modal-detalhes__video-wrap iframe {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 100%;
+  max-width: 100%;
+  aspect-ratio: 16 / 9;
+  min-height: 220px;
+  border: 0;
+  border-radius: var(--raio-borda);
+}
+
+.modal-detalhes__info {
+  margin-top: var(--espaco-md);
+}
+
+.modal-detalhes__info h2 {
+  margin: 0 0 var(--espaco-xs);
+}
+
+.modal-detalhes__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--espaco-md);
+  margin: 0 0 var(--espaco-sm);
+  color: var(--cor-texto-secundario);
+}
+
+.modal-detalhes__info p {
+  margin: 0 0 var(--espaco-sm);
+}
+
+.modal-detalhes__info p:last-child {
+  margin-bottom: 0;
+}
+/* ==========================================================================
+   MODAL DE CONFIGURAÇÕES: FIELDSET, LEGEND E TOGGLES ON/OFF (SEM JS)
+   ========================================================================== */
+
+.modal-configuracoes .botao-acao {
+  color: var(--cor-texto);
+}
+
+.config-form {
+  clear: both;
+  margin-top: var(--espaco-xs);
+}
+
+.config-grupo {
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-borda);
+  padding: var(--espaco-md);
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaco-sm);
+}
+
+.config-grupo__titulo {
+  padding: 0 var(--espaco-xs);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--cor-texto);
+}
+
+.config-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--espaco-md);
+  padding: var(--espaco-sm) var(--espaco-md);
+  background: var(--cor-superficie-elevada);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-borda);
+}
+
+.config-item__rotulo {
+  font-weight: 600;
+  color: var(--cor-texto);
+  cursor: pointer;
+  flex: 1;
+}
+
+.config-item__controlo {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Mantém o input focável por teclado mas visualmente oculto */
+.toggle__input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+}
+
+.toggle__switch {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--espaco-xs);
+  cursor: pointer;
+  user-select: none;
+}
+
+.toggle__pista {
+  position: relative;
+  width: 48px;
+  height: 26px;
+  background: var(--cor-borda);
+  border-radius: 999px;
+  transition: background var(--transicao);
+  flex-shrink: 0;
+}
+
+.toggle__pista::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 20px;
+  height: 20px;
+  background: var(--cor-texto);
+  border-radius: 50%;
+  transition: transform var(--transicao);
+}
+
+.toggle__estado {
+  min-width: 2.5rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--cor-texto-secundario);
+}
+
+.toggle__estado::before {
+  content: "OFF";
+}
+
+/* Estado ON quando o checkbox está marcado */
+.toggle__input:checked + .toggle__switch .toggle__pista {
+  background: var(--cor-destaque);
+}
+
+.toggle__input:checked + .toggle__switch .toggle__pista::after {
+  transform: translateX(22px);
+}
+
+.toggle__input:checked + .toggle__switch .toggle__estado {
+  color: var(--cor-texto);
+}
+
+.toggle__input:checked + .toggle__switch .toggle__estado::before {
+  content: "ON";
+}
+
+.toggle__input:focus-visible + .toggle__switch {
+  outline: 2px solid var(--cor-foco);
+  outline-offset: 3px;
+  border-radius: var(--raio-borda);
+}
+/* ==========================================================================
+   2. FOCO POR TECLADO, CONTAINER QUERIES E CSS AVANÇADO
+   ========================================================================== */
+
+:is(a, button, summary, [tabindex]):focus-visible {
+  outline: 2px solid var(--cor-foco);
+  outline-offset: 3px;
+  border-radius: var(--raio-borda);
+}
+
+/* Contentor de grelha para container queries */
+.nav-list > ul > li {
+  container-type: inline-size;
+  container-name: grelha-categoria;
+}
+
+@container grelha-categoria (min-width: 640px) {
+  .filmes,
+  .series,
+  .curtas,
+  .originais,
+  .documentarios {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--espaco-md);
+  }
+}
+
+/* Destaque de cartão quando contém foco de teclado ou hover */
+article.hero {
+  container-type: inline-size;
+  border-radius: var(--raio-borda);
+  transition: transform var(--transicao), box-shadow var(--transicao);
+
+  &:has(:is(a, button):focus-visible),
+  &:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px color-mix(in srgb, var(--cor-fundo) 70%, transparent);
+  }
+}
+
+/* ==========================================================================
+   3. RESPONSIVIDADE PROGRESSIVA (MIN-WIDTH: TABLET E DESKTOP)
+   ========================================================================== */
+
+@media (min-width: 768px) {
+  header {
+    padding: 20px 32px 14px;
+    grid-template-areas:
+      "logo nav botoes";
+    grid-template-columns: auto 1fr auto;
+    align-items: center;
+  }
+
+  .cabecalho__botoes {
+    margin-right: 0;
+    gap: var(--espaco-lg);
+  }
+
+  .menu-categorias {
+    padding: 0 16px;
+  }
+
+  .principal {
+    padding: 0 32px;
+  }
+
+  .filmes,
+  .series,
+  .curtas,
+  .originais,
+  .documentarios {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: var(--espaco-md);
+  }
+}
+
+@media (min-width: 1200px) {
+  body {
+    padding-bottom: 6rem;
+  }
+
+  .principal {
+    max-width: 1360px;
+    margin-inline: auto;
+  }
+
+  .filmes,
+  .series,
+  .curtas,
+  .originais,
+  .documentarios {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: var(--espaco-lg);
+  }
+
+  .bottom-menu {
+    bottom: 16px;
+    padding: 0.85rem 2rem;
+  }
 }
