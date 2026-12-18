@@ -9,6 +9,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
   </head>
   <body>
+    <a href="#conteudo-principal" class="skip-link" hidden>Saltar para o conteúdo principal</a>
     <header class="cabecalho">
       <div class="cabecalho__logo">
         <img src="https://i.pinimg.com/736x/eb/aa/44/ebaa441df578a3e48e26ef1a15a04e3c.jpg"
@@ -19,10 +20,44 @@
         <button  type="button" class="botao-icone" data-popover-target="modal-transferencias" aria-label="Ver todas as transferências">
           <i class="fas fa-download icon-white" aria-hidden="true"></i>
         </button>
+        <dialog id="modal-transferencias" popover class="modal-detalhes">
+    <div class="modal-detalhes__conteudo">
+      <button
+        type="button"
+        class="modal-detalhes__fechar"
+        popovertarget="modal-transferencias"
+        popovertargetaction="hide"
+        aria-label="Fechar transferências"
+      >
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+      <div class="modal-detalhes__info">
+        <h2>Transferências</h2>
+        <p>Não existem transferências concluídas neste momento.</p>
+      </div>
+    </div>
+  </dialog>
         <button type="button" class="botao-icone" data-popover-target="modal-notificacoes" aria-label="Abrir notificações">
           <i class="fas fa-bell icon-white" aria-hidden="true"></i>
           <span class="notificacao-sinal" aria-hidden="true"></span>
         </button>
+        <dialog id="modal-notificacoes" popover class="modal-detalhes">
+    <div class="modal-detalhes__conteudo">
+      <button
+        type="button"
+        class="modal-detalhes__fechar"
+        popovertarget="modal-notificacoes"
+        popovertargetaction="hide"
+        aria-label="Fechar notificações"
+      >
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </button>
+      <div class="modal-detalhes__info">
+        <h2>Notificações</h2>
+        <p>Novidades de Natal adicionadas ao catálogo: <strong>Horizonte Atlântico</strong>.</p>
+      </div>
+    </div>
+  </dialog>
       </div>
       <nav class="menu-categorias" aria-label="Categorias de conteúdos">
         <details class="barra-categorias" open>
@@ -31,6 +66,7 @@
           </summary>
 
           <fieldset class="filtro-categorias">
+            <legend class="sr-only">Filtrar por categoria</legend>
             <button class="chip" href="#series">Séries</button>
             <button class="chip" href="#filmes">Filmes</button>
             <button class="chip" href="#curtas">Curtas</button>
@@ -86,14 +122,14 @@
       <section class="nav-list">
         <ul>
 
-          <h2>Filmes para maratonar este Natal</h2>
-          <li><section class="filmes">
+          <div clas="submenu"><h2>Filmes para maratonar este Natal</h2></div>
+          <li><section class="filmes" id="filmes">
             <article class="hero">
         <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-f1" data-popover-target="modal-f1" aria-label="Ver detalhes">
@@ -133,7 +169,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3  class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3  class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-f2" data-popover-target="modal-f2" aria-label="Ver detalhes">
@@ -173,7 +209,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-f3" data-popover-target="modal-f3" aria-label="Ver detalhes">
@@ -213,7 +249,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-f4" data-popover-target="modal-f4" aria-label="Ver detalhes">
@@ -254,7 +290,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-f5" data-popover-target="modal-f5" aria-label="Ver detalhes">
@@ -291,15 +327,14 @@
     </dialog>
 
            </section></li>
-
-          <h2>Séries de Natal</h2>
-          <li><section class="series">
+          <div clas="submenu"><h2>Séries de Natal</h2></div>
+          <li><section class="series" id="series">
             <article class="hero">
         <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-s1" data-popover-target="modal-s1" aria-label="Ver detalhes">
@@ -340,7 +375,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-s2" data-popover-target="modal-s2" aria-label="Ver detalhes">
@@ -381,7 +416,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-s3" data-popover-target="modal-s3" aria-label="Ver detalhes">
@@ -422,7 +457,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-s4" data-popover-target="modal-s4" aria-label="Ver detalhes">
@@ -463,7 +498,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-s5" data-popover-target="modal-s5" aria-label="Ver detalhes">
@@ -500,14 +535,14 @@
     </dialog>
 
            </section></li>
-          <h2>Curtas de Natal</h2>
-          <li><section class="curtas">
+          <div clas="submenu"><h2>Curtas de Natal</h2></div>
+          <li><section class="curtas" id="curtas">
             <article class="hero">
         <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-c1" data-popover-target="modal-c1" aria-label="Ver detalhes">
@@ -548,7 +583,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-c2" data-popover-target="modal-c2" aria-label="Ver detalhes">
@@ -589,7 +624,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-c3" data-popover-target="modal-c3" aria-label="Ver detalhes">
@@ -630,7 +665,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-c4" data-popover-target="modal-c4" aria-label="Ver detalhes">
@@ -671,7 +706,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-c5" data-popover-target="modal-c5" aria-label="Ver detalhes">
@@ -708,14 +743,14 @@
     </dialog>
 
            </section></li>
-          <h2>Originais para este Natal</h2>
-          <li><section class="originais">
+          <div clas="submenu"><h2>Originais para este Natal</h2></div> 
+          <li><section class="originais" id="originais">
             <article class="hero">
         <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-o1" data-popover-target="modal-o1" aria-label="Ver detalhes">
@@ -756,7 +791,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-o2" data-popover-target="modal-o2" aria-label="Ver detalhes">
@@ -797,7 +832,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-o3" data-popover-target="modal-o3" aria-label="Ver detalhes">
@@ -838,7 +873,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-o4" data-popover-target="modal-o4" aria-label="Ver detalhes">
@@ -879,7 +914,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-o5" data-popover-target="modal-o5" aria-label="Ver detalhes">
@@ -916,14 +951,14 @@
     </dialog>
 
            </section></li>
-          <h2>Documentários sobre Natal</h2>
-          <li><section class="documentarios">
+          <div clas="submenu"><h2>Documentários sobre Natal</h2></div>
+          <li><section class="documentarios" id="documentarios">
         <article class="hero">
         <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1470&q=80"
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-d1" data-popover-target="modal-d1" aria-label="Ver detalhes">
@@ -964,7 +999,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-d2" data-popover-target="modal-d2" aria-label="Ver detalhes">
@@ -1005,7 +1040,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-d3" data-popover-target="modal-d3" aria-label="Ver detalhes">
@@ -1046,7 +1081,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-d4" data-popover-target="modal-d4" aria-label="Ver detalhes">
@@ -1086,7 +1121,7 @@
           alt="Cena panorâmica de um farol costeiro ao entardecer junto ao oceano"
           class="hero__imagem"        >
         <div class="hero__overlay">
-          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h1>
+          <h3 class="hero__titulo">HORIZONTE ATLÂNTICO</h3>
           <span class="hero__ano">2013</span>
           <p class="hero__meta">Original · Expedição · Misterioso · HD</p>
             <button type="button" class="cta-primario" popovertarget="modal-d5" data-popover-target="modal-d5" aria-label="Ver detalhes">
@@ -1129,7 +1164,9 @@
     <footer>
     <div class="bottom-menu">
       <a href="#conteudo-principal" aria-label="Retornar à página inicial"><div class="bottom-button"><i class="fa fa-home"></i></div></a>
-      <div class="bottom-button" aria-label="Realizar Pesquisa"><i class="fa fa-search"></i></div>
+      <div class="bottom-button" >
+        <button type="button" class="bottom-button" aria-label="Realizar pesquisa">
+        </div>
       <div class="bottom-button">
         <button type="button"  class="botao-acao"  popovertarget="modal-configuracoes" aria-label="Abrir configurações">
           <i class="fas fa-cog" aria-hidden="true"></i>
