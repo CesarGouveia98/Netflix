@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Netflix — Projeto I de Design Hipermédia</title>
     <link rel="icon" href="https://upload.wikimedia.org/wikipedia/commons/0/08/Netflix_2015_logo.svg" />
-    <link rel="stylesheet" href="ProjetoDH-Parte.css" />
+    <link rel="stylesheet" href="ProjetoDH-Parte1.css" />
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
   </head>
   <body>
@@ -66,22 +66,21 @@
         </dialog>
       </div>
 
-      <nav class="menu-categorias" aria-label="Categorias de conteúdos">
-        <details class="barra-categorias" open>
-          <summary class="barra-categorias__topo" aria-label="Alternar menu de categorias">
-            <i class="fas fa-chevron-down seta" aria-hidden="true"></i>
-          </summary>
+          <nav class="menu-categorias" aria-label="Categorias de conteúdos">
+            <details class="barra-categorias" open>
+              <summary class="barra-categorias__topo" aria-label="Alternar menu de categorias">
+                <i class="fas fa-chevron-down seta" aria-hidden="true"></i>
+              </summary>
 
-          <fieldset class="filtro-categorias">
-            <legend class="sr-only">Filtrar por categoria</legend>
-            <a class="chip" href="#series">Séries</a>
-            <a class="chip" href="#filmes">Filmes</a>
-            <a class="chip" href="#curtas">Curtas</a>
-            <a class="chip" href="#originais">Originais</a>
-            <a class="chip" href="#documentarios">Documentários</a>
-          </fieldset>
-        </details>
-      </nav>
+              <ul class="filtro-categorias">
+                <li><a class="chip" href="#series">Séries</a></li>
+                <li><a class="chip" href="#filmes">Filmes</a></li>
+                <li><a class="chip" href="#curtas">Curtas</a></li>
+                <li><a class="chip" href="#originais">Originais</a></li>
+                <li><a class="chip" href="#documentarios">Documentários</a></li>
+              </ul>
+            </details>
+          </nav>
     </header>
 
     <main id="conteudo-principal" class="principal">

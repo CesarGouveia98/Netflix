@@ -32,6 +32,9 @@ html {
 }
 
 body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
   margin: 0;
   min-width: 320px;
   padding-bottom: 5.5rem;
@@ -39,6 +42,13 @@ body {
   color: var(--cor-texto);
   font-family: "Roboto", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   line-height: 1.5;
+  overflow-x: clip;
+}
+main.principal {
+  flex: 1 0 auto;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
   overflow-x: clip;
 }
 
@@ -138,6 +148,12 @@ header {
   padding: 4px 0;
   box-sizing: border-box;
 }
+.menu-categorias,
+.barra-categorias,
+.filtro-categorias {
+  min-width: 0;
+  max-width: 100%;
+}
 
 details.barra-categorias {
   width: 100%;
@@ -169,15 +185,15 @@ details.barra-categorias {
 }
 
 .filtro-categorias {
-  width: 100%;
-  margin: 8px 0 0;
-  border: none;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
   gap: 8px;
-  padding: 0 8px 10px;
-  box-sizing: border-box;
+}
+
+.filtro-categorias > li {
+  flex: 0 1 auto;
+  min-width: 0;
 }
 
 .botao-icone,
@@ -199,7 +215,8 @@ details.barra-categorias {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  white-space: nowrap;
+  text-align: center;
+  white-space: normal;
   gap: var(--espaco-xs);
   min-height: var(--chip-min-height);
   padding: var(--espaco-xs) var(--espaco-sm);
@@ -247,12 +264,14 @@ article.hero {
   container-type: inline-size;
   transition: transform var(--transicao), box-shadow var(--transicao);
 
-  &:has(:is(a, button):focus-visible),
-  &:hover {
+  }
+  
+  article.hero:has(:is(a:focus-visible, button:focus-visible)),
+  article.hero:hover {
     transform: translateY(-2px);
     box-shadow: 0 10px 24px color-mix(in srgb, var(--cor-fundo) 75%, transparent);
   }
-}
+
 
 .hero__imagem {
   width: 100%;
@@ -303,16 +322,28 @@ article.hero {
 
 /* Rodapé flutuante */
 footer {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
   display: flex;
   justify-content: center;
+}
+main.principal {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: clip;
 }
 
 .bottom-menu {
   width: fit-content;
-  display: flex;
+  min-width: var(--chip-min-height);
+  max-width: calc(100vw - 24px);
+  min-height: var(--chip-min-height);
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 2.25rem;
+  gap: clamp(1rem, 6vw, 2.25rem);
   position: fixed;
   bottom: 12px;
   z-index: 40;
@@ -322,15 +353,9 @@ footer {
   padding: 0.65rem 1.4rem;
   border: 2px solid var(--cor-borda);
   border-radius: 40px;
-}
-
-.bottom-button {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: var(--chip-min-height);
-  min-height: var(--chip-min-height);
-  color: var(--cor-texto);
+  left: 50%;
+  transform: translateX(-50%);
+  box-sizing: border-box;
 }
 
 /* ==========================================================================
@@ -545,8 +570,47 @@ footer {
 .nav-list > ul > li {
   container-type: inline-size;
   container-name: grelha-categoria;
+  overflow: hidden;
 }
 
+.nav-list > ul > li > section {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: var(--espaco-sm);
+  width: max-content;
+  animation: rodar-categoria 45s linear infinite;
+  will-change: transform;
+}
+@keyframes rodar-categoria {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+.nav-list > ul > li {
+  container-type: inline-size;
+  container-name: grelha-categoria;
+  overflow: hidden;
+}
+.nav-list > ul > li > section > article.hero {
+  flex: 0 0 clamp(170px, 28vw, 260px);
+}
+/* Pausa para permitir clicar/navegar com conforto */
+.nav-list > ul > li > section:hover,
+.nav-list > ul > li > section:focus-within {
+  animation-play-state: paused;
+}
+/* Respeita preferência de movimento reduzido (acessibilidade) */
+@media (prefers-reduced-motion: reduce) {
+  .nav-list > ul > li > section {
+    animation: none;
+    flex-wrap: wrap;
+    width: auto;
+  }
+}
 @container grelha-categoria (min-width: 640px) {
   .filmes,
   .series,
