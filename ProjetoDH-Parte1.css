@@ -223,7 +223,7 @@ details.barra-categorias {
   padding: var(--espaco-xs) var(--espaco-sm);
   border-radius: var(--raio-borda);
   border: 1px solid var(--cor-borda);
-  background: var(--cor-superficie-elevada);
+  background: var(--cor-fundo);
   color: var(--cor-texto);
   font-weight: 600;
   cursor: pointer;
@@ -276,8 +276,12 @@ article.hero {
 
 .hero__overlay {
   padding: var(--espaco-sm);
-  background: linear-gradient(180deg, rgba(8, 11, 14, 0.25) 0%, rgba(8, 11, 14, 0.94) 45%);
+  height: 100%;
+  position: relative;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(8, 11, 14, 0.72) 0%, rgba(8, 11, 14, 0.96) 45%);
 }
+
 
 .hero__titulo {
   margin: 0 0 var(--espaco-xxs);
@@ -298,6 +302,8 @@ article.hero {
 }
 
 .cta-primario {
+  position: relative;
+  z-index: 1;
   display: inline-flex;
   align-items: center;
   gap: var(--espaco-xs);
@@ -305,14 +311,16 @@ article.hero {
   padding: var(--espaco-xs) var(--espaco-md);
   border: 0;
   border-radius: var(--raio-borda);
-  background: var(--cor-destaque);
+  background: #c80711;
   color: var(--cor-texto);
   font-weight: 700;
   cursor: pointer;
 }
 
-.cta-primario:hover {
-  background: var(--cor-destaque-hover);
+.cta-primario:hover,
+.cta-primario:focus-visible {
+  background: #a4050d;
+  color: #ffffff;
 }
 
 /* Rodapé flutuante */
@@ -323,12 +331,7 @@ footer {
   display: flex;
   justify-content: center;
 }
-main.principal {
-  width: 100%;
-  max-width: 100%;
-  box-sizing: border-box;
-  overflow-x: clip;
-}
+
 
 .bottom-menu {
   width: fit-content;
@@ -351,6 +354,35 @@ main.principal {
   left: 50%;
   transform: translateX(-50%);
   box-sizing: border-box;
+}
+.avaliacao-estrelas {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.estrelas-css {
+  --percentagem: calc(var(--avaliacao, 0) / 5 * 100%);
+  position: relative;
+  display: inline-block;
+  font-size: 1.05rem;
+  line-height: 1;
+  letter-spacing: 0.12em;
+}
+
+.estrelas-css::before {
+  content: "★★★★★";
+  color: var(--cor-borda);
+}
+
+.estrelas-css::after {
+  content: "★★★★★";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: var(--percentagem);
+  overflow: hidden;
+  white-space: nowrap;
+  color: var(--cor-foco);
 }
 
 /* ==========================================================================
@@ -584,11 +616,6 @@ main.principal {
   100% {
     transform: translateX(-50%);
   }
-}
-.nav-list > ul > li {
-  container-type: inline-size;
-  container-name: grelha-categoria;
-  overflow: hidden;
 }
 .nav-list > ul > li > section > article.hero {
   flex: 0 0 clamp(150px, 28vw, 260px);
